@@ -1,0 +1,20 @@
+# 真实配置与凭据，永远不进仓库
+.env
+*.env
+USER.md
+
+# 服务器与本机路径
+*.pem
+*.key
+id_rsa*
+known_hosts
+
+# 运行产物
+*.log
+logs/
+tmp/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
